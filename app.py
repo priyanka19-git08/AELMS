@@ -760,6 +760,3 @@ if __name__ == "__main__":
     threading.Thread(target=_daily_loop, daemon=True).start()
     print("\n  Leave Management System running at http://127.0.0.1:5000\n")
     app.run(host="0.0.0.0", port=5000, debug=False, threaded=True)
-@app.route('/')
-def home():
-    return render_template('index.html')  # Or redirect(url_for('login'))
